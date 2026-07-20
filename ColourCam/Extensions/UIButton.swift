@@ -1,12 +1,11 @@
 //
 //  UIButton.swift
-//  ColourCam
+//  Fuely
 //
-//  Created by Jarrod Norwell on 17/12/2025.
+//  Created by Jarrod Norwell on 21/5/2026.
 //
 
 import ColourKit
-import Foundation
 import UIKit
 
 typealias Actions = (touchDown: (UIAction) async -> Void, touchUpInside: (UIAction) async -> Void)
@@ -45,14 +44,21 @@ extension UIButton {
 @available(iOS 26, *)
 extension UIButton.Configuration {
     static func glassConfiguration(_ size: Size, _ cornerStyle: CornerStyle,
-                                   _ image: UIImage? = nil, _ text: String? = nil, _ scale: UIImage.SymbolScale = .large) -> UIButton.Configuration {
-        var configuration: UIButton.Configuration = .glass()
+                                   _ image: UIImage? = nil, _ text: String? = nil, _ scale: UIImage.SymbolScale = .large, _ tintColor: UIColor? = nil) -> UIButton.Configuration {
+        var configuration: UIButton.Configuration = if tintColor == nil {
+            .glass()
+        } else {
+            .prominentGlass()
+        }
+        if let tintColor {
+            configuration.baseBackgroundColor = .clear
+            configuration.baseForegroundColor = tintColor
+        }
         configuration.buttonSize = size
         configuration.cornerStyle = cornerStyle
         if let image {
             configuration.image = image
-                .applyingSymbolConfiguration(.init(scale: scale))?
-                .applyingSymbolConfiguration(.init(weight: .bold))
+                .applyingSymbolConfiguration(UIImage.SymbolConfiguration(scale: scale))
         }
         
         if let text {
@@ -67,14 +73,13 @@ extension UIButton.Configuration {
     static func filledConfiguration(_ size: Size, _ cornerStyle: CornerStyle,
                                     _ image: UIImage? = nil, _ text: String? = nil, _ scale: UIImage.SymbolScale = .large) -> UIButton.Configuration {
         var configuration: UIButton.Configuration = .filled()
-        configuration.baseBackgroundColor = .systemBackground.withAlphaComponent(2 / 3)
-        configuration.baseForegroundColor = .label
+        configuration.baseBackgroundColor = .label
+        configuration.baseForegroundColor = .systemBackground
         configuration.buttonSize = size
         configuration.cornerStyle = cornerStyle
         if let image {
             configuration.image = image
-                .applyingSymbolConfiguration(.init(scale: scale))?
-                .applyingSymbolConfiguration(.init(weight: .bold))
+                .applyingSymbolConfiguration(UIImage.SymbolConfiguration(scale: scale))
         }
         
         if let text {
@@ -87,11 +92,11 @@ extension UIButton.Configuration {
 
 extension UIButton.Configuration {
     static func configuration(_ size: Size, _ cornerStyle: CornerStyle,
-                              _ image: UIImage? = nil, _ text: String? = nil, _ scale: UIImage.SymbolScale = .large) -> UIButton.Configuration {
+                              _ image: UIImage? = nil, _ text: String? = nil, _ scale: UIImage.SymbolScale? = .large, _ tintColor: UIColor? = nil) -> UIButton.Configuration {
         if #available(iOS 26, *) {
-            glassConfiguration(size, cornerStyle, image, text, scale)
+            glassConfiguration(size, cornerStyle, image, text, scale ?? .large, tintColor)
         } else {
-            filledConfiguration(size, cornerStyle, image, text, scale)
+            filledConfiguration(size, cornerStyle, image, text, scale ?? .large)
         }
     }
 }

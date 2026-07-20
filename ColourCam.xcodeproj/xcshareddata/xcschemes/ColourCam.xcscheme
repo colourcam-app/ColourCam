@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "2650"
+   LastUpgradeVersion = "2700"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -15,7 +15,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "E616BE3D2EF1841100A3BE20"
+               BlueprintIdentifier = "E63AF2132FC5432700EC2361"
                BuildableName = "ColourCam.app"
                BlueprintName = "ColourCam"
                ReferencedContainer = "container:ColourCam.xcodeproj">
@@ -31,7 +31,7 @@
       shouldAutocreateTestPlan = "YES">
    </TestAction>
    <LaunchAction
-      buildConfiguration = "Debug"
+      buildConfiguration = "Release"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       launchStyle = "0"
@@ -39,12 +39,13 @@
       ignoresPersistentStateOnLaunch = "NO"
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
-      allowLocationSimulation = "YES">
+      allowLocationSimulation = "YES"
+      queueDebuggingEnableBacktraceRecording = "Yes">
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E616BE3D2EF1841100A3BE20"
+            BlueprintIdentifier = "E63AF2132FC5432700EC2361"
             BuildableName = "ColourCam.app"
             BlueprintName = "ColourCam"
             ReferencedContainer = "container:ColourCam.xcodeproj">
@@ -61,7 +62,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E616BE3D2EF1841100A3BE20"
+            BlueprintIdentifier = "E63AF2132FC5432700EC2361"
             BuildableName = "ColourCam.app"
             BlueprintName = "ColourCam"
             ReferencedContainer = "container:ColourCam.xcodeproj">

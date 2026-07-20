@@ -2,10 +2,11 @@
 //  SceneDelegate.swift
 //  ColourCam
 //
-//  Created by Jarrod Norwell on 16/12/2025.
+//  Created by Jarrod Norwell on 26/5/2026.
 //
 
 import ColourKit
+import ConstraintKit
 import FontKit
 import OnboardingKit
 import SwiftUI
@@ -13,9 +14,9 @@ import UIKit
 
 class SceneDelegate : UIResponder, UIWindowSceneDelegate {
     var window: UIWindow? = nil
-    
-    var onboardingModel: OnboardingModel = OnboardingModel()
 
+    var onboardingModel: OnboardingModel = OnboardingModel()
+    
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = scene as? UIWindowScene else {
             return
@@ -23,38 +24,12 @@ class SceneDelegate : UIResponder, UIWindowSceneDelegate {
         
         Task {
             await onboardingModel.cameraAccess.checkAuthorisationStatus()
-            UserDefaults.standard.set(await onboardingModel.cameraAccess.authorised,
-                                      forKey: "colourcam.3.0.1.cameraAccessGranted")
-            
-            let cameraAccessGranted: Bool = UserDefaults.standard.bool(forKey: "colourcam.3.0.1.cameraAccessGranted")
-            let onboardingComplete: Bool = UserDefaults.standard.bool(forKey: "colourcam.3.0.1.onboardingComplete")
-            
-            window = UIWindow(windowScene: windowScene)
-            guard let window else {
-                return
-            }
-            
-            window.rootViewController = if cameraAccessGranted && onboardingComplete {
-                ViewController()
-            } else {
-                controller(onboardingModel, cameraAccessGranted, onboardingComplete)
-            }
-            
-            window.makeKeyAndVisible()
+            UserDefaults.standard.set(await onboardingModel.cameraAccess.authorised, forKey: "colourcam.cameraAccessGranted")
         }
-    }
-
-    func sceneDidDisconnect(_ scene: UIScene) { }
-
-    func sceneDidBecomeActive(_ scene: UIScene) { }
-
-    func sceneWillResignActive(_ scene: UIScene) { }
-
-    func sceneWillEnterForeground(_ scene: UIScene) { }
-
-    func sceneDidEnterBackground(_ scene: UIScene) { }
-    
-    func controller(_ onboardingModel: OnboardingModel, _ cameraAccessGranted: Bool, _ onboardingComplete: Bool) -> UIViewController {
+        
+        let cameraAccessGranted: Bool = UserDefaults.standard.bool(forKey: "colourcam.cameraAccessGranted")
+        let onboardingComplete: Bool = UserDefaults.standard.bool(forKey: "colourcam.onboardingComplete")
+        
         var settingsController: OBController {
             let image: UIImage? = UIImage(systemName: "gearshape.fill")
             
@@ -66,10 +41,10 @@ class SceneDelegate : UIResponder, UIWindowSceneDelegate {
             let secondaryTextConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                                     color: .secondaryLabel,
                                                                                     font: UIFont.regular(from: .body),
-                                                                                    text: "Access to the Camera has been denied and ColourCam cannot function without it. Please go to the Settings app to allow access")
+                                                                                    text: "Access to Camera has been denied and ColourCam cannot function without it. Please go to the Settings app to allow access")
             
             let buttons: [(UIButton.Configuration, @MainActor (UIViewController) async -> Void)] = [
-                (UIButton.Configuration.glassConfiguration(.large, .capsule, nil, "Open Settings"), { controller in
+                (UIButton.Configuration.configuration(.large, .capsule, nil, "Open Settings"), { controller in
                     guard let url: URL = URL(string: UIApplication.openSettingsURLString),
                           UIApplication.shared.canOpenURL(url) else {
                         return
@@ -89,7 +64,7 @@ class SceneDelegate : UIResponder, UIWindowSceneDelegate {
         }
         
         var onboardingController: OBController {
-            let image: UIImage? = UIImage(systemName: "lightspectrum.horizontal")
+            let image: UIImage? = UIImage(systemName: "camera.aperture")
             
             let textConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                            color: .label,
@@ -99,7 +74,7 @@ class SceneDelegate : UIResponder, UIWindowSceneDelegate {
             let secondaryTextConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                                     color: .secondaryLabel,
                                                                                     font: UIFont.regular(from: .body),
-                                                                                    text: "Capture colour information from the environment around you in real-time")
+                                                                                    text: "Capture snapshots of colour from the environment")
             
             let tertiaryTextConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                                    color: .tertiaryLabel,
@@ -107,7 +82,7 @@ class SceneDelegate : UIResponder, UIWindowSceneDelegate {
                                                                                    text: "Developed by Jarrod Norwell\nLicensed under GPLv3")
             
             let buttons: [(UIButton.Configuration, @MainActor (UIViewController) async -> Void)] = [
-                (UIButton.Configuration.glassConfiguration(.large, .capsule, nil, "Continue"), { controller in
+                (UIButton.Configuration.configuration(.large, .capsule, nil, "Continue"), { controller in
                     await self.onboardingModel.camera(controller: controller)
                 })
             ]
@@ -121,10 +96,31 @@ class SceneDelegate : UIResponder, UIWindowSceneDelegate {
             return OBController(configuration: configuration)
         }
         
-        return if !cameraAccessGranted && onboardingComplete {
-            settingsController
-        } else {
-            onboardingController
+        
+        window = UIWindow(windowScene: windowScene)
+        guard let window else {
+            return
         }
+        window.rootViewController = if cameraAccessGranted && onboardingComplete {
+            TabController()
+        } else {
+            if !cameraAccessGranted && onboardingComplete {
+                settingsController
+            } else {
+                onboardingController
+            }
+        }
+        window.tintColor = .systemBlue
+        window.makeKeyAndVisible()
     }
+
+    func sceneDidDisconnect(_ scene: UIScene) {}
+
+    func sceneDidBecomeActive(_ scene: UIScene) {}
+
+    func sceneWillResignActive(_ scene: UIScene) {}
+
+    func sceneWillEnterForeground(_ scene: UIScene) {}
+
+    func sceneDidEnterBackground(_ scene: UIScene) {}
 }

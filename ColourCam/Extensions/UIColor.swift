@@ -2,10 +2,9 @@
 //  UIColor.swift
 //  ColourCam
 //
-//  Created by Jarrod Norwell on 20/12/2025.
+//  Created by Jarrod Norwell on 29/5/2026.
 //
 
-import Foundation
 import UIKit
 
 extension UIColor {
@@ -15,6 +14,14 @@ extension UIColor {
             green: CGFloat((Float((rgba & 0x00ff00) >> 8)) / 255.0),
             blue: CGFloat((Float((rgba & 0x0000ff) >> 0)) / 255.0),
             alpha: 1.0)
+    }
+    
+    func toImage(size: CGSize) -> UIImage {
+        let renderer: UIGraphicsImageRenderer = UIGraphicsImageRenderer(size: size)
+        return renderer.image { context in
+            setFill()
+            context.fill(CGRect(origin: .zero, size: size))
+        }
     }
     
     var hex: String {

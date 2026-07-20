@@ -1,11 +1,12 @@
 //
 //  OnboardingModel.swift
-//  ColourCam
+//  Fuely
 //
-//  Created by Jarrod Norwell on 17/12/2025.
+//  Created by Jarrod Norwell on 21/5/2026.
 //
 
 import ColourKit
+import CoreLocation
 import FontKit
 import OnboardingKit
 import SwiftUI
@@ -14,10 +15,8 @@ import UIKit
 actor OnboardingModel {
     var cameraAccess: CameraAccess = CameraAccess()
     
-    @MainActor func camera(controller: UIViewController) async {
+    func camera(controller: UIViewController) async {
         var cameraController: OBController {
-            let image: UIImage? = UIImage(systemName: "camera.fill")
-            
             let textConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                            color: .label,
                                                                            font: UIFont.regular(from: .extraLargeTitle),
@@ -26,22 +25,20 @@ actor OnboardingModel {
             let secondaryTextConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                                     color: .secondaryLabel,
                                                                                     font: UIFont.regular(from: .body),
-                                                                                    text: "ColourCam requires access to the Camera to capture colour information from the environment")
+                                                                                    text: "ColourCam needs access to your Camera to capture snapshots of colour from the environment")
             
             let buttons: [(UIButton.Configuration, @MainActor (UIViewController) async -> Void)] = [
-                (UIButton.Configuration.glassConfiguration(.large, .capsule, nil, "Allow Access"), { controller in
+                (UIButton.Configuration.configuration(.large, .capsule, nil, "Continue"), { controller in
                     let result: Bool = await self.cameraAccess.authorise()
                     
-                    UserDefaults.standard.set(result,
-                                              forKey: "colourcam.3.0.1.cameraAccessGranted")
-                    UserDefaults.standard.set(true,
-                                              forKey: "colourcam.3.0.1.onboardingComplete")
+                    UserDefaults.standard.set(result, forKey: "colourcam.cameraAccessGranted")
+                    UserDefaults.standard.set(true, forKey: "colourcam.onboardingComplete")
                     
                     if result {
-                        DispatchQueue.main.async {
-                            let viewController: ViewController = ViewController()
-                            viewController.modalPresentationStyle = .fullScreen
-                            controller.present(viewController, animated: true)
+                        onMainThread {
+                            let tabController: TabController = TabController()
+                            tabController.modalPresentationStyle = .fullScreen
+                            controller.present(tabController, animated: true)
                         }
                     } else {
                         await self.settings(controller: controller)
@@ -49,21 +46,21 @@ actor OnboardingModel {
                 })
             ]
             
-            let configuration: OBControllerConfiguration = OBControllerConfiguration(image: image,
+            let configuration: OBControllerConfiguration = OBControllerConfiguration(image: UIImage(systemName: "camera.fill"),
                                                                                      textConfiguration: textConfiguration,
                                                                                      secondaryConfiguration: secondaryTextConfiguration,
                                                                                      tertiaryConfiguration: nil,
-                                                                                     buttons: buttons, colors: Colour.vibrantBlues)
+                                                                                     buttons: buttons, colors: Colour.vibrantGreens)
             
             let obController: OBController = OBController(configuration: configuration)
             obController.modalPresentationStyle = .fullScreen
             return obController
         }
         
-        controller.present(cameraController, animated: true)
+        await controller.present(cameraController, animated: true)
     }
     
-    @MainActor func settings(controller: UIViewController) async {
+    func settings(controller: UIViewController) async {
         var settingsController: OBController {
             let image: UIImage? = UIImage(systemName: "gearshape.fill")
             
@@ -75,10 +72,10 @@ actor OnboardingModel {
             let secondaryTextConfiguration: LabelConfiguration = LabelConfiguration(alignment: .center,
                                                                                     color: .secondaryLabel,
                                                                                     font: UIFont.regular(from: .body),
-                                                                                    text: "Access to the Camera has been denied and ColourCam cannot function without it. Please go to the Settings app to allow access")
+                                                                                    text: "Access to Camera has been denied and ColourCam cannot function without it. Please go to the Settings app to allow access")
             
             let buttons: [(UIButton.Configuration, @MainActor (UIViewController) async -> Void)] = [
-                (UIButton.Configuration.glassConfiguration(.large, .capsule, nil, "Open Settings"), { controller in
+                (UIButton.Configuration.configuration(.large, .capsule, nil, "Open Settings"), { controller in
                     guard let url: URL = URL(string: UIApplication.openSettingsURLString),
                           UIApplication.shared.canOpenURL(url) else {
                         return
@@ -99,6 +96,6 @@ actor OnboardingModel {
             return obController
         }
         
-        controller.present(settingsController, animated: true)
+        await controller.present(settingsController, animated: true)
     }
 }

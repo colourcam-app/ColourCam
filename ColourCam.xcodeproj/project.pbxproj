@@ -7,40 +7,41 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		E65C72972FB8B30100533387 /* AntiqueKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C72962FB8B30100533387 /* AntiqueKit */; };
-		E65C72992FB8B30100533387 /* ColourKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C72982FB8B30100533387 /* ColourKit */; };
-		E65C729B2FB8B30100533387 /* ConstraintKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C729A2FB8B30100533387 /* ConstraintKit */; };
-		E65C729D2FB8B30100533387 /* FontKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C729C2FB8B30100533387 /* FontKit */; };
-		E65C729F2FB8B30100533387 /* OnboardingKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C729E2FB8B30100533387 /* OnboardingKit */; };
-		E65C72A12FB8B30100533387 /* SettingsKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C72A02FB8B30100533387 /* SettingsKit */; };
-		E65C72A42FB8B32800533387 /* OnboardingKit in Frameworks */ = {isa = PBXBuildFile; productRef = E65C72A32FB8B32800533387 /* OnboardingKit */; };
-		E6DAB6552FBD549600EB485B /* AntiqueKit in Frameworks */ = {isa = PBXBuildFile; productRef = E6DAB6542FBD549600EB485B /* AntiqueKit */; };
-		E6DAB6572FBD549600EB485B /* ColourKit in Frameworks */ = {isa = PBXBuildFile; productRef = E6DAB6562FBD549600EB485B /* ColourKit */; };
-		E6DAB6592FBD549600EB485B /* ConstraintKit in Frameworks */ = {isa = PBXBuildFile; productRef = E6DAB6582FBD549600EB485B /* ConstraintKit */; };
-		E6DAB65B2FBD549600EB485B /* FontKit in Frameworks */ = {isa = PBXBuildFile; productRef = E6DAB65A2FBD549600EB485B /* FontKit */; };
-		E6DAB65D2FBD549600EB485B /* OnboardingKit in Frameworks */ = {isa = PBXBuildFile; productRef = E6DAB65C2FBD549600EB485B /* OnboardingKit */; };
-		E6DAB65F2FBD549600EB485B /* SettingsKit in Frameworks */ = {isa = PBXBuildFile; productRef = E6DAB65E2FBD549600EB485B /* SettingsKit */; };
+		E61BD1AA30080728006F4AF2 /* AntiqueKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1A930080728006F4AF2 /* AntiqueKit */; };
+		E61BD1AC30080728006F4AF2 /* ColourKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1AB30080728006F4AF2 /* ColourKit */; };
+		E61BD1AE30080728006F4AF2 /* ConstraintKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1AD30080728006F4AF2 /* ConstraintKit */; };
+		E61BD1B030080728006F4AF2 /* ExtensionsKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1AF30080728006F4AF2 /* ExtensionsKit */; };
+		E61BD1B230080728006F4AF2 /* FontKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1B130080728006F4AF2 /* FontKit */; };
+		E61BD1B430080728006F4AF2 /* OnboardingKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1B330080728006F4AF2 /* OnboardingKit */; };
+		E61BD1B630080728006F4AF2 /* SettingsKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1B530080728006F4AF2 /* SettingsKit */; };
+		E61BD1B930080E7D006F4AF2 /* AntiqueKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1B830080E7D006F4AF2 /* AntiqueKit */; };
+		E61BD1BB30080E7D006F4AF2 /* ColourKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1BA30080E7D006F4AF2 /* ColourKit */; };
+		E61BD1BD30080E7D006F4AF2 /* ConstraintKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1BC30080E7D006F4AF2 /* ConstraintKit */; };
+		E61BD1BF30080E7D006F4AF2 /* ExtensionsKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1BE30080E7D006F4AF2 /* ExtensionsKit */; };
+		E61BD1C130080E7D006F4AF2 /* FontKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1C030080E7D006F4AF2 /* FontKit */; };
+		E61BD1C330080E7D006F4AF2 /* OnboardingKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1C230080E7D006F4AF2 /* OnboardingKit */; };
+		E61BD1C530080E7D006F4AF2 /* SettingsKit in Frameworks */ = {isa = PBXBuildFile; productRef = E61BD1C430080E7D006F4AF2 /* SettingsKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		E616BE3E2EF1841100A3BE20 /* ColourCam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColourCam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E63AF2142FC5432700EC2361 /* ColourCam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColourCam.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		E616BE502EF1841200A3BE20 /* Exceptions for "ColourCam" folder in "ColourCam" target */ = {
+		E63AF2262FC5432800EC2361 /* Exceptions for "ColourCam" folder in "ColourCam" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = E616BE3D2EF1841100A3BE20 /* ColourCam */;
+			target = E63AF2132FC5432700EC2361 /* ColourCam */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		E616BE402EF1841100A3BE20 /* ColourCam */ = {
+		E63AF2162FC5432700EC2361 /* ColourCam */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				E616BE502EF1841200A3BE20 /* Exceptions for "ColourCam" folder in "ColourCam" target */,
+				E63AF2262FC5432800EC2361 /* Exceptions for "ColourCam" folder in "ColourCam" target */,
 			);
 			path = ColourCam;
 			sourceTree = "<group>";
@@ -48,41 +49,42 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		E616BE3B2EF1841100A3BE20 /* Frameworks */ = {
+		E63AF2112FC5432700EC2361 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E6DAB65D2FBD549600EB485B /* OnboardingKit in Frameworks */,
-				E6DAB6592FBD549600EB485B /* ConstraintKit in Frameworks */,
-				E65C72972FB8B30100533387 /* AntiqueKit in Frameworks */,
-				E6DAB6552FBD549600EB485B /* AntiqueKit in Frameworks */,
-				E65C729B2FB8B30100533387 /* ConstraintKit in Frameworks */,
-				E6DAB65B2FBD549600EB485B /* FontKit in Frameworks */,
-				E65C729F2FB8B30100533387 /* OnboardingKit in Frameworks */,
-				E65C729D2FB8B30100533387 /* FontKit in Frameworks */,
-				E65C72A12FB8B30100533387 /* SettingsKit in Frameworks */,
-				E65C72A42FB8B32800533387 /* OnboardingKit in Frameworks */,
-				E6DAB6572FBD549600EB485B /* ColourKit in Frameworks */,
-				E65C72992FB8B30100533387 /* ColourKit in Frameworks */,
-				E6DAB65F2FBD549600EB485B /* SettingsKit in Frameworks */,
+				E61BD1BD30080E7D006F4AF2 /* ConstraintKit in Frameworks */,
+				E61BD1B430080728006F4AF2 /* OnboardingKit in Frameworks */,
+				E61BD1B930080E7D006F4AF2 /* AntiqueKit in Frameworks */,
+				E61BD1B630080728006F4AF2 /* SettingsKit in Frameworks */,
+				E61BD1AA30080728006F4AF2 /* AntiqueKit in Frameworks */,
+				E61BD1BF30080E7D006F4AF2 /* ExtensionsKit in Frameworks */,
+				E61BD1C130080E7D006F4AF2 /* FontKit in Frameworks */,
+				E61BD1C330080E7D006F4AF2 /* OnboardingKit in Frameworks */,
+				E61BD1C530080E7D006F4AF2 /* SettingsKit in Frameworks */,
+				E61BD1B030080728006F4AF2 /* ExtensionsKit in Frameworks */,
+				E61BD1AE30080728006F4AF2 /* ConstraintKit in Frameworks */,
+				E61BD1AC30080728006F4AF2 /* ColourKit in Frameworks */,
+				E61BD1BB30080E7D006F4AF2 /* ColourKit in Frameworks */,
+				E61BD1B230080728006F4AF2 /* FontKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		E616BE352EF1841100A3BE20 = {
+		E63AF20B2FC5432700EC2361 = {
 			isa = PBXGroup;
 			children = (
-				E616BE402EF1841100A3BE20 /* ColourCam */,
-				E616BE3F2EF1841100A3BE20 /* Products */,
+				E63AF2162FC5432700EC2361 /* ColourCam */,
+				E63AF2152FC5432700EC2361 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		E616BE3F2EF1841100A3BE20 /* Products */ = {
+		E63AF2152FC5432700EC2361 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				E616BE3E2EF1841100A3BE20 /* ColourCam.app */,
+				E63AF2142FC5432700EC2361 /* ColourCam.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -90,80 +92,81 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		E616BE3D2EF1841100A3BE20 /* ColourCam */ = {
+		E63AF2132FC5432700EC2361 /* ColourCam */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E616BE512EF1841200A3BE20 /* Build configuration list for PBXNativeTarget "ColourCam" */;
+			buildConfigurationList = E63AF2272FC5432800EC2361 /* Build configuration list for PBXNativeTarget "ColourCam" */;
 			buildPhases = (
-				E616BE3A2EF1841100A3BE20 /* Sources */,
-				E616BE3B2EF1841100A3BE20 /* Frameworks */,
-				E616BE3C2EF1841100A3BE20 /* Resources */,
+				E63AF2102FC5432700EC2361 /* Sources */,
+				E63AF2112FC5432700EC2361 /* Frameworks */,
+				E63AF2122FC5432700EC2361 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				E616BE402EF1841100A3BE20 /* ColourCam */,
+				E63AF2162FC5432700EC2361 /* ColourCam */,
 			);
 			name = ColourCam;
 			packageProductDependencies = (
-				E65C72962FB8B30100533387 /* AntiqueKit */,
-				E65C72982FB8B30100533387 /* ColourKit */,
-				E65C729A2FB8B30100533387 /* ConstraintKit */,
-				E65C729C2FB8B30100533387 /* FontKit */,
-				E65C729E2FB8B30100533387 /* OnboardingKit */,
-				E65C72A02FB8B30100533387 /* SettingsKit */,
-				E65C72A32FB8B32800533387 /* OnboardingKit */,
-				E6DAB6542FBD549600EB485B /* AntiqueKit */,
-				E6DAB6562FBD549600EB485B /* ColourKit */,
-				E6DAB6582FBD549600EB485B /* ConstraintKit */,
-				E6DAB65A2FBD549600EB485B /* FontKit */,
-				E6DAB65C2FBD549600EB485B /* OnboardingKit */,
-				E6DAB65E2FBD549600EB485B /* SettingsKit */,
+				E61BD1A930080728006F4AF2 /* AntiqueKit */,
+				E61BD1AB30080728006F4AF2 /* ColourKit */,
+				E61BD1AD30080728006F4AF2 /* ConstraintKit */,
+				E61BD1AF30080728006F4AF2 /* ExtensionsKit */,
+				E61BD1B130080728006F4AF2 /* FontKit */,
+				E61BD1B330080728006F4AF2 /* OnboardingKit */,
+				E61BD1B530080728006F4AF2 /* SettingsKit */,
+				E61BD1B830080E7D006F4AF2 /* AntiqueKit */,
+				E61BD1BA30080E7D006F4AF2 /* ColourKit */,
+				E61BD1BC30080E7D006F4AF2 /* ConstraintKit */,
+				E61BD1BE30080E7D006F4AF2 /* ExtensionsKit */,
+				E61BD1C030080E7D006F4AF2 /* FontKit */,
+				E61BD1C230080E7D006F4AF2 /* OnboardingKit */,
+				E61BD1C430080E7D006F4AF2 /* SettingsKit */,
 			);
 			productName = ColourCam;
-			productReference = E616BE3E2EF1841100A3BE20 /* ColourCam.app */;
+			productReference = E63AF2142FC5432700EC2361 /* ColourCam.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		E616BE362EF1841100A3BE20 /* Project object */ = {
+		E63AF20C2FC5432700EC2361 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2620;
-				LastUpgradeCheck = 2650;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2700;
 				TargetAttributes = {
-					E616BE3D2EF1841100A3BE20 = {
-						CreatedOnToolsVersion = 26.2;
+					E63AF2132FC5432700EC2361 = {
+						CreatedOnToolsVersion = 26.5;
 					};
 				};
 			};
-			buildConfigurationList = E616BE392EF1841100A3BE20 /* Build configuration list for PBXProject "ColourCam" */;
+			buildConfigurationList = E63AF20F2FC5432700EC2361 /* Build configuration list for PBXProject "ColourCam" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = E616BE352EF1841100A3BE20;
+			mainGroup = E63AF20B2FC5432700EC2361;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */,
+				E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = E616BE3F2EF1841100A3BE20 /* Products */;
+			productRefGroup = E63AF2152FC5432700EC2361 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				E616BE3D2EF1841100A3BE20 /* ColourCam */,
+				E63AF2132FC5432700EC2361 /* ColourCam */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		E616BE3C2EF1841100A3BE20 /* Resources */ = {
+		E63AF2122FC5432700EC2361 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -173,7 +176,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		E616BE3A2EF1841100A3BE20 /* Sources */ = {
+		E63AF2102FC5432700EC2361 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -183,23 +186,24 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		E616BE522EF1841200A3BE20 /* Debug */ = {
+		E63AF2282FC5432800EC2361 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = Z3ZEABYY6P;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ColourCam/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = ColourCam;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
-				INFOPLIST_KEY_NSCameraUsageDescription = "ColourCam requires access to the Camera to capture colour information from the environment";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "ColourCam requires access to the Photo Library to save captured colours and generated gradients";
+				INFOPLIST_KEY_NSCameraUsageDescription = "ColourCam needs access to your Camera to capture snapshots of colour from the environment";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "ColourCam needs access to your Camera to capture snapshots of colour from the environment";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -223,23 +227,24 @@
 			};
 			name = Debug;
 		};
-		E616BE532EF1841200A3BE20 /* Release */ = {
+		E63AF2292FC5432800EC2361 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = Z3ZEABYY6P;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = ColourCam/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = ColourCam;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
-				INFOPLIST_KEY_NSCameraUsageDescription = "ColourCam requires access to the Camera to capture colour information from the environment";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "ColourCam requires access to the Photo Library to save captured colours and generated gradients";
+				INFOPLIST_KEY_NSCameraUsageDescription = "ColourCam needs access to your Camera to capture snapshots of colour from the environment";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "ColourCam needs access to your Camera to capture snapshots of colour from the environment";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -263,7 +268,7 @@
 			};
 			name = Release;
 		};
-		E616BE542EF1841200A3BE20 /* Debug */ = {
+		E63AF22A2FC5432800EC2361 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -316,7 +321,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -328,7 +333,7 @@
 			};
 			name = Debug;
 		};
-		E616BE552EF1841200A3BE20 /* Release */ = {
+		E63AF22B2FC5432800EC2361 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -375,7 +380,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -389,20 +394,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		E616BE392EF1841100A3BE20 /* Build configuration list for PBXProject "ColourCam" */ = {
+		E63AF20F2FC5432700EC2361 /* Build configuration list for PBXProject "ColourCam" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E616BE542EF1841200A3BE20 /* Debug */,
-				E616BE552EF1841200A3BE20 /* Release */,
+				E63AF22A2FC5432800EC2361 /* Debug */,
+				E63AF22B2FC5432800EC2361 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E616BE512EF1841200A3BE20 /* Build configuration list for PBXNativeTarget "ColourCam" */ = {
+		E63AF2272FC5432800EC2361 /* Build configuration list for PBXNativeTarget "ColourCam" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E616BE522EF1841200A3BE20 /* Debug */,
-				E616BE532EF1841200A3BE20 /* Release */,
+				E63AF2282FC5432800EC2361 /* Debug */,
+				E63AF2292FC5432800EC2361 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -410,7 +415,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */ = {
+		E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/jarrodnorwell/AntiqueKit";
 			requirement = {
@@ -421,65 +426,70 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		E65C72962FB8B30100533387 /* AntiqueKit */ = {
+		E61BD1A930080728006F4AF2 /* AntiqueKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = AntiqueKit;
 		};
-		E65C72982FB8B30100533387 /* ColourKit */ = {
+		E61BD1AB30080728006F4AF2 /* ColourKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = ColourKit;
 		};
-		E65C729A2FB8B30100533387 /* ConstraintKit */ = {
+		E61BD1AD30080728006F4AF2 /* ConstraintKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = ConstraintKit;
 		};
-		E65C729C2FB8B30100533387 /* FontKit */ = {
+		E61BD1AF30080728006F4AF2 /* ExtensionsKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ExtensionsKit;
+		};
+		E61BD1B130080728006F4AF2 /* FontKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = FontKit;
 		};
-		E65C729E2FB8B30100533387 /* OnboardingKit */ = {
+		E61BD1B330080728006F4AF2 /* OnboardingKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = OnboardingKit;
 		};
-		E65C72A02FB8B30100533387 /* SettingsKit */ = {
+		E61BD1B530080728006F4AF2 /* SettingsKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = SettingsKit;
 		};
-		E65C72A32FB8B32800533387 /* OnboardingKit */ = {
+		E61BD1B830080E7D006F4AF2 /* AntiqueKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = OnboardingKit;
-		};
-		E6DAB6542FBD549600EB485B /* AntiqueKit */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
 			productName = AntiqueKit;
 		};
-		E6DAB6562FBD549600EB485B /* ColourKit */ = {
+		E61BD1BA30080E7D006F4AF2 /* ColourKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
 			productName = ColourKit;
 		};
-		E6DAB6582FBD549600EB485B /* ConstraintKit */ = {
+		E61BD1BC30080E7D006F4AF2 /* ConstraintKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
 			productName = ConstraintKit;
 		};
-		E6DAB65A2FBD549600EB485B /* FontKit */ = {
+		E61BD1BE30080E7D006F4AF2 /* ExtensionsKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			productName = ExtensionsKit;
+		};
+		E61BD1C030080E7D006F4AF2 /* FontKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
 			productName = FontKit;
 		};
-		E6DAB65C2FBD549600EB485B /* OnboardingKit */ = {
+		E61BD1C230080E7D006F4AF2 /* OnboardingKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
 			productName = OnboardingKit;
 		};
-		E6DAB65E2FBD549600EB485B /* SettingsKit */ = {
+		E61BD1C430080E7D006F4AF2 /* SettingsKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E6DAB6532FBD549600EB485B /* XCRemoteSwiftPackageReference "AntiqueKit" */;
+			package = E61BD1B730080E7D006F4AF2 /* XCRemoteSwiftPackageReference "AntiqueKit" */;
 			productName = SettingsKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = E616BE362EF1841100A3BE20 /* Project object */;
+	rootObject = E63AF20C2FC5432700EC2361 /* Project object */;
 }
